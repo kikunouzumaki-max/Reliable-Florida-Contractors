@@ -1,0 +1,52 @@
+import { Review } from '@/types'
+
+export const reviews: Review[] = [
+  {
+    id: '1',
+    author: 'Mike K.',
+    role: 'Local Guide',
+    location: 'Fort Lauderdale',
+    rating: 5,
+    date: '2024-03-15',
+    text: 'Working with Orel from Reliable Florida Contractors was a true pleasure. As the GM, he sets the tone with his honesty, professionalism, and genuine personality, which is something rare to find in South Florida\'s contracting world. He was transparent about timelines, costs, and always followed up when he said he would. Highly recommend.',
+    featured: true,
+    service: 'kitchen-remodeling',
+    initials: 'MK',
+  },
+  {
+    id: '2',
+    author: 'P Jay',
+    role: 'Verified Reviewer',
+    location: 'South Florida',
+    rating: 5,
+    date: '2023-06-20',
+    text: 'I had a really great experience with this company. I worked with Orel the project manager and I loved that he communicated with me every step of the way. It was great team work with Shawn the contractor. Whenever there were issues, we worked through them together. I would recommend this company.',
+    featured: true,
+    service: 'bathroom-remodeling',
+    initials: 'PJ',
+  },
+  {
+    id: '3',
+    author: 'Johnoi B.',
+    role: 'Verified Reviewer',
+    location: 'Fort Lauderdale',
+    rating: 5,
+    date: '2023-11-08',
+    text: 'Great company, and quality work. Very pleased with the job the crew performed. Orel was amazing managing the project.',
+    featured: true,
+    service: 'full-renovations',
+    initials: 'JB',
+  },
+  {
+    id: '4', author: 'Sarah M.', role: 'Homeowner', location: 'Coral Springs',
+    rating: 5, date: '2024-01-12',
+    text: 'RFC transformed our dated kitchen into something we are genuinely proud of. On time, on budget, and Orel was reachable every single day.',
+    featured: false, service: 'kitchen-remodeling', initials: 'SM',
+  },
+  {
+    id: '5', author: 'David R.', role: 'Property Investor', location: 'Miami',
+    rating: 5, date: '2024-02-05',
+    text: 'I\'ve used RFC on three investment properties now. Consistent quality, honest pricing, and the kind of communication I\'ve never gotten from any other contractor in South Florida.',
+    featured: false, service: 'full-renovations', initials: 'DR',
+  },
+]

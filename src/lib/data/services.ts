@@ -1,0 +1,78 @@
+import { Service } from '@/types'
+
+export const services: Service[] = [
+  {
+    slug: 'kitchen-remodeling',
+    title: 'Kitchen remodeling',
+    shortDesc: 'The heart of your home, rebuilt the way you always imagined it.',
+    heroHeadline: 'Kitchen remodeling in Fort Lauderdale that lasts.',
+    heroSub: 'The kitchen is the room your family lives in — and the project most South Florida homeowners dread handing to the wrong contractor. We\'re the right one.',
+    body: 'From custom cabinetry and countertop fabrication to plumbing rough-ins and final tile work, RFC handles every trade under one accountable roof. Most kitchen projects run 4–8 weeks from demo to final walkthrough — and we give you a firm timeline at the estimate stage.',
+    features: ['Custom cabinetry & hardware','Countertop fabrication & install','Tile work & backsplash','Plumbing rough-in & fixtures','Electrical & lighting','Flooring & transitions'],
+    faqs: [
+      { q: 'How long does a kitchen remodel take in South Florida?', a: 'Most kitchen projects run 4–8 weeks from demo to final walkthrough. We give you a firm timeline at the estimate stage — and we stick to it.' },
+      { q: 'Do I need permits for a kitchen remodel?', a: 'For structural or electrical changes, yes. RFC handles all permitting on your behalf — you never have to deal with the city directly.' },
+      { q: 'What does a kitchen remodel cost in Broward County?', a: 'Entry-level refreshes start around $18k. Full gut renovations typically run $40k–$80k depending on scope. We give you a detailed line-item estimate before you commit to anything.' },
+    ],
+    icon: 'chef-hat',
+    image: 'https://picsum.photos/seed/kitchen/800/600',
+  },
+  {
+    slug: 'bathroom-remodeling',
+    title: 'Bathroom remodeling',
+    shortDesc: 'Spa-quality finishes. Zero guesswork. Exactly on schedule.',
+    heroHeadline: 'Bathroom remodeling that transforms your daily routine.',
+    heroSub: 'A bathroom remodel done right adds both value and joy to your home. Done wrong, it\'s months of regret. We do it right.',
+    body: 'Whether you\'re refreshing a guest bath or gutting a master en-suite, RFC delivers clean, waterproof, lasting results. We manage tile, plumbing, vanities, lighting, and all finishes as a single coordinated package.',
+    features: ['Full demolition & waterproofing','Custom tile installation','Vanity & fixture selection','Shower & bathtub fitting','Lighting & ventilation','Accessibility upgrades'],
+    faqs: [
+      { q: 'How long does a bathroom remodel take?', a: 'A full bathroom gut renovation typically takes 2–4 weeks. We scope it precisely at the estimate stage.' },
+      { q: 'Can you match existing tile?', a: 'We source from over 200 tile suppliers across South Florida. In most cases, yes — or we\'ll find a beautiful upgrade.' },
+    ],
+    icon: 'bath',
+    image: 'https://picsum.photos/seed/bathroom/800/600',
+  },
+  {
+    slug: 'garage-conversions',
+    title: 'Garage conversions',
+    shortDesc: 'Unlock the potential of the most underused space in your home.',
+    heroHeadline: 'Turn your garage into the space your family actually needs.',
+    heroSub: 'A garage conversion is one of the highest-ROI renovations you can make in South Florida. RFC handles permits, insulation, HVAC, and finishes end-to-end.',
+    body: 'From home offices and guest suites to ADUs and hobby rooms, we convert garages into livable, permitted, code-compliant spaces. RFC is experienced with Broward County ADU regulations and HOA approval processes.',
+    features: ['Permit & HOA navigation','Insulation & drywall','HVAC & electrical','Flooring & finishes','Door & window installation','ADU-ready plumbing rough-in'],
+    faqs: [
+      { q: 'Can I convert my garage to an ADU in Broward County?', a: 'Yes, subject to zoning and HOA rules. RFC handles all applications and inspections on your behalf.' },
+      { q: 'Does a garage conversion require permits?', a: 'Always. Any conversion to habitable space requires permits. We manage the entire permitting process.' },
+    ],
+    icon: 'home',
+    image: 'https://picsum.photos/seed/garage/800/600',
+  },
+  {
+    slug: 'home-additions',
+    title: 'Home additions',
+    shortDesc: 'More room for your family. More value for your investment.',
+    heroHeadline: 'Expand your home without leaving the neighborhood you love.',
+    heroSub: 'Room additions, second-story additions, sunrooms — RFC plans and builds structural expansions that match your existing home and exceed your expectations.',
+    body: 'A well-executed home addition can add 20–30% to your property value. RFC manages structural engineering, permits, foundation work, framing, roofing tie-ins, and all interior finishes as a single turnkey project.',
+    features: ['Structural engineering coordination','Foundation & framing','Roofline tie-ins','Permit management','Interior finishes package','Inspection sign-off'],
+    faqs: [
+      { q: 'How long does a home addition take?', a: 'Typical room additions run 8–16 weeks depending on size and complexity. We provide a precise timeline after the site assessment.' },
+    ],
+    icon: 'plus-square',
+    image: 'https://picsum.photos/seed/addition/800/600',
+  },
+  {
+    slug: 'full-renovations',
+    title: 'Full renovations',
+    shortDesc: 'Start-to-finish transformation with one accountable team.',
+    heroHeadline: 'One team. One point of contact. One complete renovation.',
+    heroSub: 'Full home renovations are complex. The difference between a smooth project and a nightmare is having a single accountable partner who manages everything. That\'s RFC.',
+    body: 'From gut demo to final punch-list, RFC coordinates every trade — framing, plumbing, electrical, HVAC, tile, cabinetry, flooring, and painting. Orel oversees personally. You get weekly progress updates and a dedicated project manager for the duration.',
+    features: ['Full demolition & haul-away','Structural modifications','All trades coordinated','Weekly progress reports','Dedicated project manager','Final walkthrough with Orel'],
+    faqs: [
+      { q: 'How do you manage multiple trades on a full renovation?', a: 'Orel schedules and supervises all subcontractors directly. You deal with one person — not six different crews.' },
+    ],
+    icon: 'layout',
+    image: 'https://picsum.photos/seed/renovation/800/600',
+  },
+]

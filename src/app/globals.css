@@ -1,26 +1,58 @@
-@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap');
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+@theme {
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-body: var(--font-dm-sans), system-ui, sans-serif;
+  --font-mono: var(--font-dm-mono), ui-monospace, monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+:root {
+  --font-playfair: 'Playfair Display', Georgia, serif;
+  --font-dm-sans:  'DM Sans', system-ui, sans-serif;
+  --font-dm-mono:  'DM Mono', ui-monospace, monospace;
+  --brand-green:   #1D6E47;
+  --brand-gold:    #D4A017;
+  --page-bg:       #F5F4F2;
+  --text-body:     #2A2926;
+  --text-muted:    #737069;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --brand-green: #3D9E72;
+    --page-bg:     #1A1918;
+    --text-body:   #E8E6E0;
+    --text-muted:  #9C9A92;
   }
 }
 
+html { scroll-behavior: smooth; }
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-dm-sans);
+  background-color: var(--page-bg);
+  color: var(--text-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display { font-family: var(--font-playfair); }
+
+.animate-reveal { opacity: 0; }
+.animate-reveal.in-view { animation: fadeUp 0.6s cubic-bezier(0,0,0.2,1) forwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-reveal, .animate-reveal.in-view {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+*:focus-visible {
+  outline: 2px solid var(--brand-green);
+  outline-offset: 2px;
 }
